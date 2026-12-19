@@ -23,9 +23,9 @@
     "release:artifacts": "bun run build:packages && node scripts/pack-release.mjs"
   },
   "devDependencies": {
-    "@types/node": "^26.6.3",
+    "@types/node": "^26.6.12",
     "esbuild": "0.28.2",
-    "tsx": "^4.20.5",
+    "tsx": "^4.23.16",
     "typescript": "^7.0.2"
   },
   "engines": {
